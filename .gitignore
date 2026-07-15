@@ -1,0 +1,18 @@
+# Carpetas generadas automáticamente por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+
+# Archivos de Visual Studio
+.vs/
+.idea/
+*.csproj
+*.sln
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
